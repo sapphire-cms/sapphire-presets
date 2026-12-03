@@ -78,14 +78,12 @@ fields:
 
   - name: start-date
     label: Start Date
-    # TODO: change type to date
-    type: text
+    type: date
     description: Date when the series began publication.
 
   - name: end-date
     label: End Date
-    # TODO: change type to date
-    type: text
+    type: date
     description: Date when the series was completed.
 
   - name: seo-title

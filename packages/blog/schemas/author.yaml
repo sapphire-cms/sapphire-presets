@@ -99,8 +99,7 @@ fields:
 
       - name: url
         label: URL
-        # TODO: change type to url
-        type: text
+        type: url
         required: true
 
       - name: label

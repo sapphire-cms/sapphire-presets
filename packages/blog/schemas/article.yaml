@@ -104,14 +104,12 @@ fields:
 
   - name: publication-date
     label: Publication Date
-    # TODO: change type to date-time
-    type: text
+    type: date-time
     description: Editorial publication date displayed to readers.
 
   - name: updated-date
     label: Updated Date
-    # TODO: change type to date-time
-    type: text
+    type: date-time
     description: Date of the last significant editorial revision.
 
   - name: featured
@@ -157,8 +155,7 @@ fields:
 
       - name: url
         label: URL
-        # TODO: change type to url
-        type: text
+        type: url
         required: true
         description: URL of the referenced source.
 
@@ -169,8 +166,7 @@ fields:
 
       - name: publication-date
         label: Publication Date
-        # TODO: change type to date
-        type: text
+        type: date
         description: Date when the source was originally published.
 
   # Rights and attribution
@@ -187,8 +183,7 @@ fields:
 
   - name: original-url
     label: Original URL
-    # TODO: change type to url
-    type: text
+    type: url
     description: URL where the article was originally published.
 
   # Search engine optimization
@@ -205,8 +200,7 @@ fields:
 
   - name: canonical-url
     label: Canonical URL
-    # TODO: change type to url
-    type: text
+    type: url
     description: Preferred canonical URL of the article.
 
   - name: no-index
